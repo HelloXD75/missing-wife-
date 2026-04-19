@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Important Questions 💕</title>
+  <style>
+    body {
+      background-color: pink;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #yes {
+      background-color: #ff4d88;
+      color: white;
+    }
+    #no {
+      background-color: #666;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<h1 id="question">Can I lay on your thighs? 🥺</h1>
+
+<button id="yes" onclick="nextQuestion(true)">Yes</button>
+<button id="no" onclick="nextQuestion(false)">No</button>
+
+<script>
+let step = 0;
+
+function nextQuestion(answer) {
+  const question = document.getElementById("question");
+
+  step++;
+
+  if (step === 1) {
+    question.innerText = "Can I lay on your chest? 💗";
+  } else if (step === 2) {
+    question.innerText = "Do you love me? ❤️";
+  } else {
+    if (answer) {
+      question.innerText = "YAYYY I LOVE YOU TOO 😭💖";
+    } else {
+      question.innerText = "Okay… I still love you 🥲💔";
+    }
+    document.getElementById("yes").style.display = "none";
+    document.getElementById("no").style.display = "none";
+  }
+}
+</script>
+
+</body>
+</html>
